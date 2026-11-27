@@ -28,6 +28,14 @@ Add a customizable VAT / Tax Number field to WooCommerce checkout with HPOS-comp
 | Transient caching, VIES company badge on orders & Admin VIES Tester | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub VAT & Tax Number Validator WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-vat-validator-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-vat-validator/releases).
@@ -38,3 +46,11 @@ Add a customizable VAT / Tax Number field to WooCommerce checkout with HPOS-comp
 
 - Product Page & Pro: https://wpforgehub.com/product/vat-validator/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/vat-validator/](https://wpforgehub.com/product/vat-validator/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
